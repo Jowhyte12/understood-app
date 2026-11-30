@@ -2,6 +2,7 @@
   "name": "understood-app",
   "version": "0.1.0",
   "private": true,
+  "packageManager": "yarn@4.6.0",
   "scripts": {
     "dev": "next dev --turbopack",
     "build": "next build",
@@ -10,7 +11,7 @@
   },
   "dependencies": {
     "framer-motion": "^12.4.9",
-    "next": "15.2.0",
+    "next": "15.2.6",
     "react": "^19.0.0",
     "react-dom": "^19.0.0",
     "react-icons": "^5.5.0"

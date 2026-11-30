@@ -246,7 +246,7 @@ export default function Home() {
                 </tbody>
               </table>
             </div>
-            {orders.length > 0 && <div className="recent-order"><span className="recent-indicator" /><strong>Recent simulated order</strong><span>{orders[0].side} ${Number(orders[0].amount).toFixed(2)} USD of {orders[0].symbol.split("/")[0]}</span><span className="demo-order-tag">DEMO</span></div>}
+            {orders.length > 0 && <div className="recent-order"><span className="recent-indicator" /><strong>Recent simulated order</strong><span>{orders[0].side} ${Number(orders[0].amount).toLocaleString("en-US", { minimumFractionDigits: 2, maximumFractionDigits: 2 })} USD of {orders[0].symbol.split("/")[0]}</span><span className="demo-order-tag">DEMO</span></div>}
           </section>
           <footer className="page-footer"><span>© 2026 Aster Markets</span><span>Demo environment · Educational purposes only</span><div><a href="#learn">Help center</a><a href="#learn">Risk disclosure</a><a href="#learn">Privacy</a></div></footer>
         </section>
